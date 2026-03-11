@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- CONTAINER -->
+    <div class="container">
+      <!-- NAVBAR -->
+      <div class="navbar">
+        <div class="logo">
+          <h4>Tomato.</h4>
+        </div>
+        <div class="navlinks">
+          <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#Menu">Menu</a></li>
+            <li><a href="#App">Mobile app</a></li>
+            <li><a href="#Contact">Contact us</a></li>
+          </ul>
+        </div>
+        <div class="icon">
+          <i class="fa-solid fa-cart-shopping" style="cursor: pointer;"></i>
+          <a href="#" class="btnadmin">Admin Panel</a>
+          <a href="#" class="btnadmin">SignIn</a>
+        </div>
+      </div>
+
+      <!-- HERO -->
+      <div class="hero" id="Home">
+        <img src="./assets/header_img.png" alt="" />
+        <div class="heroContent">
+          <h1>Order your</h1>
+          <h1>favourite food here</h1>
+          <div class="heroPara">
+            <p>
+              Choose from a diverse menu featuring a delectable array of dishes
+              cratted with the finest ingredients and culinary expertise. Our
+              mission is to satisfy your cravings and and elevate your dining
+              experience, one delicious meal at a time
+            </p>
+          </div>
+          <button class="btnVm">View Menu</button>
+        </div>
+      </div>
+
+      <!-- MENU TYPES -->
+      <section id="Menu">
+        <div class="menu">
+          <h1>MENU</h1>
+          <p>
+            Choose from a diverse menu featuring a delectable array of dishes.
+            Our mission is to satisfy your cravings and elevate your dining
+            experience,one delicious meal at a time.
+          </p>
+        </div>
+        <div class="menubtn">
+          <div class="menutypes active" data-filter="all">
+            <h1>All</h1>
+            <p>All</p>
+          </div>
+          <div class="menutypes" data-filter="Salad">
+            <img src="./assets/menu_1.png" alt="" />
+            <p class="menu_name">Salad</p>
+          </div>
+
+          <div class="menutypes" data-filter="Rolls">
+            <img src="./assets/menu_2.png" alt="" />
+            <p class="menu_name" style="padding: 5px 42px">Rolls</p>
+          </div>
+
+          <div class="menutypes" data-filter="Desert">
+            <img src="./assets/menu_3.png" alt="" />
+            <p class="menu_name">Desert</p>
+          </div>
+
+          <div class="menutypes" data-filter="Sandwhich">
+            <img src="./assets/menu_4.png" alt="" />
+            <p class="menu_name" style="padding: 5px 32px">Sandwhich</p>
+          </div>
+
+          <div class="menutypes" data-filter="Cake">
+            <img src="./assets/menu_5.png" alt="" />
+            <p class="menu_name" style="padding: 5px 47px">Cake</p>
+          </div>
+
+          <div class="menutypes" data-filter="veg">
+            <img src="./assets/menu_6.png" alt="" />
+
+            <p class="menu_name">Pure veg</p>
+          </div>
+
+          <div class="menutypes" data-filter="Pasta">
+            <img src="./assets/menu_7.png" alt="" />
+            <p class="menu_name">Pasta</p>
+          </div>
+          <div class="menutypes" data-filter="Noodles">
+            <img src="./assets/menu_8.png" alt="" />
+            <p class="menu_name">Noodles</p>
+          </div>
+        </div>
+        <hr style="width: 80%; margin: 0 auto" />
+
+        <!-- CARDS -->
+        <div class="cards_section">
+          <div class="allMenus">
+            <div class="menucards">
+              <img src="./assets/food_1.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Cucumber salad</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$12</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Salad">
+              <img src="./assets/food_2.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Ceaser salad</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$16</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Salad">
+              <img src="./assets/food_3.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Clover salad</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Salad">
+              <img src="./assets/food_4.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pan salad</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$16</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Rolls">
+              <img src="./assets/food_5.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Lasgana</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$20</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Rolls">
+              <img src="./assets/food_6.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Shawarma</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$18</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Rolls">
+              <img src="./assets/food_7.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Spring rolls</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$20</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Rolls">
+              <img src="./assets/food_8.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Meat pockets</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Desert">
+              <img src="./assets/food_9.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Smoothy</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$5</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Desert">
+              <img src="./assets/food_10.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Honey desert</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$20</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Desert">
+              <img src="./assets/food_11.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pudding</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$15</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Desert">
+              <img src="./assets/food_12.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Icecream</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$5</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Sandwhich">
+              <img src="./assets/food_13.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Sandwhich</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+
+            <div class="menucards Sandwhich">
+              <img src="./assets/food_14.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Sandwhich</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Sandwhich">
+              <img src="./assets/food_15.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Sandwhich</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Sandwhich">
+              <img src="./assets/food_16.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Loaf salad</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Cake">
+              <img src="./assets/food_17.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Cupcake</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Cake">
+              <img src="./assets/food_18.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Cheesecake</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Cake">
+              <img src="./assets/food_19.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Cake</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Cake">
+              <img src="./assets/food_20.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Cheesecake</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$14</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards">
+              <img src="./assets/food_21.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Fish steak</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$21</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Salad">
+              <img src="./assets/food_22.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Salad</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$15</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Salad">
+              <img src="./assets/food_23.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Veggy salad</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$20</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards veg">
+              <img src="./assets/food_24.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Veggy Rice</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$24</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Pasta">
+              <img src="./assets/food_25.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pasta</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$23</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Pasta">
+              <img src="./assets/food_26.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pasta</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$24</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Pasta">
+              <img src="./assets/food_27.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>White Pasta</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$27</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Pasta">
+              <img src="./assets/food_28.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pasta</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$30</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Pasta">
+              <img src="./assets/food_29.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pasta</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$25</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Pasta">
+              <img src="./assets/food_30.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pasta</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$24</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Pasta">
+              <img src="./assets/food_31.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Pasta</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$26</h2>
+                </div>
+              </div>
+            </div>
+            <div class="menucards Noodles">
+              <img src="./assets/food_32.png" alt="" />
+              <div class="menucontiant">
+                <div class="menu_name">
+                  <h3>Ramen</h3>
+                  <div class="card_icon">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+                <p>
+                  Food provides essential nutrients for over health and
+                  well-being
+                </p>
+                <div class="menu_price">
+                  <h2>$28</h2>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="appsection" id="App">
+        <div class="downloadApp">
+          <h1 style="text-align: center">
+            For Better Experience Download <br />
+            Tomato App
+          </h1>
+        </div>
+        <div class="store_img">
+          <div class="appImg"><img src="./assets/play_store.png" alt="" /></div>
+          <div class="appImg"><img src="./assets/app_store.png" alt="" /></div>
+        </div>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div class="footer" id="Contact">
+        <div class="review f1">
+          <img src="./assets/logo.png" alt="" />
+          <p>
+            Delicious meals delivered straight to your door. Experience the
+            taste of convenience with our wide range of cuisines and easy online
+            ordering. Satisfaction guaranteed with every bite!
+          </p>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-linkedin-in"></i>
+          <i class="fa-brands fa-twitter"></i>
+        </div>
+        <div class="company f1">
+          <h1>Company</h1>
+          <h4>Home</h4>
+          <h4>About us</h4>
+          <h4>Dilivery</h4>
+          <h4>Privacy policy</h4>
+        </div>
+        <div class="contact_info f1">
+          <h1>Get In Touch</h1>
+          <h4>+91 8978456512</h4>
+          <h4>druvipalmar@gmail.com</h4>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
